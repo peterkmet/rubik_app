@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+@~/.claude/skills/static-web/SKILL.md
+
 Pokyny pre Claude Code pri práci v tomto repozitári. Detailná špecifikácia
 projektu je v [`docs/PRG.md`](docs/PRG.md) – pri rozporoch má prednosť PRG.md.
 
